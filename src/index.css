@@ -1,0 +1,37 @@
+@import "tailwindcss";
+/* Make the whole page black and remove default margins */
+#right {
+    overflow-y: auto;            /* allow vertical scrolling */
+    -ms-overflow-style: none;    /* IE and Edge */
+    scrollbar-width: none;       /* Firefox */
+}
+
+/* WebKit browsers */
+#right::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  background-color: #000; /* full-page black */
+  color: #fff;            /* text readable on black */
+}
+
+/* Ensure React root covers full viewport so background is continuous */
+#root {
+  min-height: 100vh;
+  background-color: #000;
+}
+
+/* If your app root has a class like .App, also ensure it grows */
+.App {
+  min-height: 100vh;
+  background-color: transparent; /* keep page black from body/#root */
+}
+
+/* If note cards themselves are white, override them */
+.note, .note-card {
+  background-color: #111; /* dark card bg instead of white */
+  color: #fff;
+}

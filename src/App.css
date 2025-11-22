@@ -1,0 +1,11 @@
+#right {
+    overflow-y: auto;            /* allow vertical scrolling */
+    -ms-overflow-style: none;    /* IE and Edge */
+    scrollbar-width: none;       /* Firefox */
+}
+
+/* WebKit browsers */
+#right::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
